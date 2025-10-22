@@ -1,0 +1,8 @@
+/workspace/src/main/java/com/ranksystem/Rank.java
+/workspace/src/main/java/com/ranksystem/PlayerData.java
+/workspace/src/main/java/com/ranksystem/database/DatabaseManager.java
+/workspace/src/main/java/com/ranksystem/commands/RankCommand.java
+/workspace/src/main/java/com/ranksystem/RankSystem.java
+/workspace/src/main/java/com/ranksystem/listeners/PlayerListener.java
+/workspace/src/main/java/com/ranksystem/gui/RankMenu.java
+/workspace/src/main/java/com/ranksystem/managers/PlayerDataManager.java

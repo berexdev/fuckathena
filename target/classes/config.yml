@@ -1,0 +1,39 @@
+# RankSystem Plugin Configuration
+# Modern rütbe sistemi için yapılandırma dosyası
+
+# Veritabanı ayarları
+database:
+  type: sqlite
+  file: ranksystem.db
+
+# Rütbe sistemi ayarları
+ranks:
+  # Rütbe yükseltme mesajları
+  upgrade_messages:
+    enabled: true
+    sound: "ENTITY_PLAYER_LEVELUP"
+    title: "§a§lRütbe Yükseltildi!"
+    subtitle: "§e{rank} §arütbesine yükseldiniz!"
+  
+  # Rütbe gereksinimleri (otomatik olarak Rank.java'dan alınır)
+  requirements:
+    auto_update: true
+
+# GUI ayarları
+gui:
+  title: "§6§lRütbe Sistemi"
+  size: 54
+  refresh_delay: 20 # tick cinsinden
+
+# Mesajlar
+messages:
+  prefix: "§6[RankSystem] §r"
+  no_permission: "§cBu komutu kullanma izniniz yok!"
+  player_not_found: "§cOyuncu bulunamadı!"
+  rank_upgraded: "§a§lTebrikler! §e{rank} §arütbesine yükseldiniz!"
+  requirements_not_met: "§cRütbe gereksinimleri karşılanmamış!"
+  
+# Debug ayarları
+debug:
+  enabled: false
+  log_database_queries: false
