@@ -1,0 +1,21 @@
+name: RankSystem
+version: '1.0.0'
+main: com.server.ranksystem.RankSystem
+api-version: '1.18'
+author: Server
+description: Modern rank system with GUI
+depend: [Vault]
+
+commands:
+  rütbe:
+    description: Rütbe menüsünü açar
+    aliases: [rank, rutbe]
+    usage: /rütbe
+
+permissions:
+  ranksystem.admin:
+    description: Admin permissions
+    default: op
+  ranksystem.use:
+    description: Use rank system
+    default: true
