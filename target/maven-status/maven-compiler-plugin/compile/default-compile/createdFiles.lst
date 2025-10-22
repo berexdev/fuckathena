@@ -1,0 +1,8 @@
+com/ranksystem/Rank.class
+com/ranksystem/managers/PlayerDataManager.class
+com/ranksystem/database/DatabaseManager.class
+com/ranksystem/commands/RankCommand.class
+com/ranksystem/gui/RankMenu.class
+com/ranksystem/listeners/PlayerListener.class
+com/ranksystem/RankSystem.class
+com/ranksystem/PlayerData.class
