@@ -1,0 +1,16 @@
+name: Rutbe
+main: me.zenox.rutbe.RutbePlugin
+version: 1.0.0
+api-version: 1.18
+authors: ["zenox"]
+description: Modern rütbe (rank) GUI with Vault requirements
+depend: [Vault]
+commands:
+  rutbe:
+    description: Rütbe menüsünü açar
+    usage: /<command>
+    aliases: ["rütbe"]
+permissions:
+  rutbe.use:
+    description: Rütbe menüsünü açma izni
+    default: true
