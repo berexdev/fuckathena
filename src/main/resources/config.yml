@@ -1,0 +1,75 @@
+# Rütbe Sistemi Ayarları
+# Rank System Configuration
+
+# Database settings
+database:
+  type: "sqlite" # sqlite or mysql
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "ranksystem"
+    username: "root"
+    password: "password"
+
+# Rütbe gereksinimleri / Rank requirements
+ranks:
+  Savaşçı:
+    display_name: "&c&lSavaşçı"
+    kills_required: 1000
+    money_required: 3000
+    playtime_required: 36000 # 10 saat (saniye)
+    permission: "ranksystem.rank.savasci"
+    order: 1
+    
+  Şövalye:
+    display_name: "&6&lŞövalye"
+    kills_required: 3000
+    money_required: 6000
+    playtime_required: 72000 # 20 saat (saniye)
+    permission: "ranksystem.rank.sovalye"
+    order: 2
+    
+  Terminatör:
+    display_name: "&5&lTerminatör"
+    kills_required: 5000
+    money_required: 10000
+    playtime_required: 108000 # 30 saat (saniye)
+    permission: "ranksystem.rank.terminator"
+    order: 3
+    
+  Soul:
+    display_name: "&d&lSoul"
+    kills_required: 100000
+    money_required: 50000
+    playtime_required: 360000 # 100 saat (saniye)
+    permission: "ranksystem.rank.soul"
+    order: 4
+
+# Mesajlar / Messages
+messages:
+  prefix: "&8[&d&lRÜTBE&8] &7"
+  rank_claimed: "&aRütbe başarıyla alındı: {rank}"
+  rank_already_owned: "&cBu rütbeye zaten sahipsin!"
+  requirements_not_met: "&cGereksinimler karşılanmadı!"
+  no_permission: "&cBu komutu kullanma izniniz yok!"
+  
+  menu:
+    title: "&d&lRÜTBE SİSTEMİ"
+    your_stats: "&e&lİstatistikleriniz:"
+    kills: "&7Öldürme: &a{kills}"
+    money: "&7Para: &a{money}"
+    playtime: "&7Oyun Süresi: &a{playtime} saat"
+    
+    rank_locked: "&c&lKİLİTLİ"
+    rank_unlocked: "&a&lAKTİF"
+    rank_available: "&e&lALINABİLİR"
+    
+    requirements: "&6&lGEREKSİNİMLER:"
+    requirement_kills: "&7• Öldürme: &f{current}/{required} {status}"
+    requirement_money: "&7• Para: &f{current}/{required} {status}"
+    requirement_playtime: "&7• Oyun Süresi: &f{current}/{required} saat {status}"
+    
+    status_completed: "&a✔"
+    status_incomplete: "&c✘"
+    
+    click_to_claim: "&a&lTıkla ve Al!"
