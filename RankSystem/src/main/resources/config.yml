@@ -1,0 +1,43 @@
+# RankSystem Configuration
+
+# Mesajlar
+messages:
+  prefix: "&8[&6RankSystem&8] &r"
+  no-permission: "&cBu komutu kullanma izniniz yok!"
+  rank-upgraded: "&a&lTebrikler! &f{rank} &arütbesine yükseldiniz!"
+  requirements-not-met: "&cGereksinimleriniz karşılanmıyor!"
+  current-rank: "&6Mevcut Rütbeniz: &f{rank}"
+  next-rank: "&6Sonraki Rütbe: &f{rank}"
+  max-rank: "&6Maksimum rütbeye ulaştınız!"
+
+# Rütbe gereksinimleri
+ranks:
+  Savaşçı:
+    kills: 1000
+    money: 3000
+    playtime: 36000  # 10 saat (saniye cinsinden)
+    display-name: "&c&lSavaşçı"
+    material: "IRON_SWORD"
+  Şövalye:
+    kills: 3000
+    money: 6000
+    playtime: 72000  # 20 saat
+    display-name: "&6&lŞövalye"
+    material: "GOLDEN_SWORD"
+  Terminatör:
+    kills: 5000
+    money: 10000
+    playtime: 108000  # 30 saat
+    display-name: "&4&lTerminatör"
+    material: "DIAMOND_SWORD"
+  Soul:
+    kills: 100000
+    money: 50000
+    playtime: 360000  # 100 saat
+    display-name: "&5&lSoul"
+    material: "NETHERITE_SWORD"
+
+# GUI Ayarları
+gui:
+  title: "&8» &6&lRÜTBE SİSTEMİ &8«"
+  size: 54
