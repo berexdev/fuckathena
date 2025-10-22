@@ -1,0 +1,21 @@
+name: RankSystem
+version: 1.0.0
+main: com.rankSystem.RankSystemPlugin
+api-version: 1.18
+author: YourName
+description: Modern rank system with GUI menu
+depend: [Vault]
+
+commands:
+  rütbe:
+    description: Open rank menu
+    usage: /rütbe
+    aliases: [rank, rutbe]
+
+permissions:
+  ranksystem.use:
+    description: Use rank system
+    default: true
+  ranksystem.admin:
+    description: Admin permissions
+    default: op
