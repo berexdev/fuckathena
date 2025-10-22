@@ -1,0 +1,42 @@
+ranks:
+  SAVASCI:
+    display: "§aSavaşçı"
+    required:
+      kills: 1000
+      money: 3000
+      hours: 10
+  SOVALYE:
+    display: "§bŞövalye"
+    required:
+      kills: 3000
+      money: 6000
+      hours: 20
+  TERMINATOR:
+    display: "§eTerminatör"
+    required:
+      kills: 5000
+      money: 10000
+      hours: 30
+  SOUL:
+    display: "§dSoul"
+    required:
+      kills: 100000
+      money: 50000
+      hours: 100
+menu:
+  title: "§8Rütbe Menüsü"
+  size: 45
+  filler: "GRAY_STAINED_GLASS_PANE"
+  items:
+    SAVASCI:
+      material: "IRON_SWORD"
+      slot: 10
+    SOVALYE:
+      material: "DIAMOND_SWORD"
+      slot: 12
+    TERMINATOR:
+      material: "NETHERITE_SWORD"
+      slot: 14
+    SOUL:
+      material: "NETHER_STAR"
+      slot: 16

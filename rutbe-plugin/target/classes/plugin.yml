@@ -1,0 +1,12 @@
+name: RutbePlugin
+main: com.example.rutbe.RutbePlugin
+version: 1.0.0
+author: AI
+api-version: 1.18
+softdepend:
+  - Vault
+commands:
+  rutbe:
+    description: Rütbe menüsünü açar
+    usage: /rutbe
+    aliases: [rütbe]
