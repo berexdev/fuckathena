@@ -1,0 +1,17 @@
+name: Rutbe
+main: dev.rutbe.RutbePlugin
+version: 1.0.0
+api-version: 1.18
+softdepend: [Vault]
+authors: ["Cursor Agent"]
+description: "Rütbe sistemi ve modern menü"
+commands:
+  rutbe:
+    description: "Rütbe menüsünü açar"
+    usage: "/rutbe"
+    aliases: ["rütbe"]
+    permission: rutbe.use
+permissions:
+  rutbe.use:
+    description: "Rütbe menüsünü kullanma izni"
+    default: true

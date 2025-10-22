@@ -1,0 +1,35 @@
+# Rütbe yapılandırması
+# Gereksinimler: öldürme sayısı, para ve oyun süresi (saat)
+ranks:
+  - id: "SAVASCI"
+    display-name: "§aSavaşçı"
+    required-kills: 1000
+    required-money: 3000
+    required-hours: 10
+    icon: "IRON_SWORD"
+  - id: "SOVALYE"
+    display-name: "§bŞövalye"
+    required-kills: 3000
+    required-money: 6000
+    required-hours: 20
+    icon: "DIAMOND_CHESTPLATE"
+  - id: "TERMINATOR"
+    display-name: "§cTerminatör"
+    required-kills: 5000
+    required-money: 10000
+    required-hours: 30
+    icon: "NETHERITE_SWORD"
+  - id: "SOUL"
+    display-name: "§5Soul"
+    required-kills: 100000
+    required-money: 50000
+    required-hours: 100
+    icon: "SOUL_SAND"
+
+menu:
+  title: "§6Rütbe Menüsü"
+  size: 27
+  glass-color: "BLACK_STAINED_GLASS_PANE"
+  upgrade-item: "EMERALD"
+  locked-item: "BARRIER"
+  current-item: "NETHER_STAR"
