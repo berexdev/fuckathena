@@ -1,0 +1,28 @@
+name: RankSystem
+version: 1.0.0
+main: com.example.ranksystem.RankSystem
+api-version: 1.18
+author: YourName
+description: Modern rank system for Minecraft 1.18.2
+website: https://example.com
+
+commands:
+  rutbe:
+    description: Opens the rank system menu
+    usage: /<command> [info|help|reload]
+    permission: ranksystem.use
+    aliases: [rank, rütbe, rutbeler]
+
+permissions:
+  ranksystem.use:
+    description: Allows players to use the rank system
+    default: true
+  ranksystem.admin:
+    description: Allows administrators to manage the rank system
+    default: op
+
+depend:
+  - PlaceholderAPI
+
+softdepend:
+  - Vault
