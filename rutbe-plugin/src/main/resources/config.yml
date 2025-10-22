@@ -1,0 +1,10 @@
+menu:
+  title: "&3Rütbe Menüsü"
+  size: 27
+messages:
+  no_vault: "&cVault veya ekonomi bulunamadı. Lütfen Vault ve bir ekonomi eklentisi yükleyin."
+  no_perm: "&cBu komutu kullanmak için izniniz yok."
+  player_only: "&cBu komut sadece oyuncular içindir."
+  not_in_order: "&cBu rütbeye yükselmek için sırayla ilerlemelisiniz."
+  not_enough: "&cGereksinimleri karşılamıyorsunuz."
+  upgraded: "&aTebrikler! %rank% rütbesine yükseldiniz!"
