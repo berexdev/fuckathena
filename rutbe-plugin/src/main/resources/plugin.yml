@@ -1,0 +1,14 @@
+name: RutbePlugin
+main: tr.rutbe.RutbePlugin
+version: 1.0.0
+author: CursorAgent
+api-version: 1.18
+commands:
+  rütbe:
+    description: Rütbe menüsünü açar
+    usage: /rütbe
+    aliases: [rutbe]
+depend:
+  - Vault
+softdepend:
+  - LuckPerms
