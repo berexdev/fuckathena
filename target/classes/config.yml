@@ -1,0 +1,97 @@
+# RankSystem Configuration
+# Modern rank system for Minecraft 1.18.2
+
+# Database settings
+database:
+  type: "YAML" # YAML, MySQL, SQLite
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "ranksystem"
+    username: "root"
+    password: "password"
+  sqlite:
+    file: "ranksystem.db"
+
+# Rank settings
+ranks:
+  # Rank requirements and rewards
+  savasci:
+    display_name: "Savaşçı"
+    color: "RED"
+    icon: "IRON_SWORD"
+    required_kills: 1000
+    required_money: 3000
+    required_playtime: 10
+    priority: 1
+    rewards:
+      - "eco give %player% 1000"
+      - "give %player% diamond_sword 1"
+  
+  sovalye:
+    display_name: "Şövalye"
+    color: "GOLD"
+    icon: "DIAMOND_SWORD"
+    required_kills: 3000
+    required_money: 6000
+    required_playtime: 20
+    priority: 2
+    rewards:
+      - "eco give %player% 2000"
+      - "give %player% diamond_helmet 1"
+  
+  terminator:
+    display_name: "Terminatör"
+    color: "DARK_RED"
+    icon: "NETHERITE_SWORD"
+    required_kills: 5000
+    required_money: 10000
+    required_playtime: 30
+    priority: 3
+    rewards:
+      - "eco give %player% 5000"
+      - "give %player% netherite_sword 1"
+  
+  soul:
+    display_name: "Soul"
+    color: "LIGHT_PURPLE"
+    icon: "ENCHANTED_BOOK"
+    required_kills: 100000
+    required_money: 50000
+    required_playtime: 100
+    priority: 4
+    rewards:
+      - "eco give %player% 10000"
+      - "give %player% nether_star 1"
+
+# Messages
+messages:
+  rank_upgrade: "&a&lTebrikler! &e%rank% &arütbesine yükseldiniz!"
+  rank_info: "&6&l=== RÜTBE BİLGİLERİNİZ ==="
+  no_permission: "&cBu komutu kullanma yetkiniz yok!"
+  player_not_found: "&cOyuncu bulunamadı!"
+  invalid_rank: "&cGeçersiz rütbe!"
+  config_reloaded: "&a&lConfig dosyası yeniden yüklendi!"
+
+# GUI settings
+gui:
+  title: "&6&lRütbe Sistemi"
+  size: 54
+  auto_refresh: true
+  refresh_interval: 20 # ticks
+
+# Features
+features:
+  auto_upgrade: true
+  rank_prefix: true
+  rank_suffix: false
+  tab_list: true
+  chat_format: true
+  death_messages: true
+  join_messages: true
+
+# Economy integration
+economy:
+  enabled: true
+  plugin: "Vault" # Vault, CMI, etc.
+  currency_symbol: "₺"
