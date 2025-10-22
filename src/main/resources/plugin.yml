@@ -1,0 +1,21 @@
+name: RankSystem
+version: 1.0.0
+main: com.bilmem.ranksystem.RankSystem
+api-version: 1.18
+author: Bilmem
+description: Modern rütbe sistemi plugin'i
+
+commands:
+  rutbe:
+    description: Rütbe menüsünü açar
+    usage: /<command>
+    permission: ranksystem.use
+    aliases: [rank, rütbe]
+
+permissions:
+  ranksystem.use:
+    description: Rütbe komutunu kullanma izni
+    default: true
+  ranksystem.admin:
+    description: Rütbe sistemi yönetim izni
+    default: op

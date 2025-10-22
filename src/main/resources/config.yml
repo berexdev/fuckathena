@@ -1,0 +1,56 @@
+# RankSystem Plugin Konfigürasyonu
+# Modern rütbe sistemi için ayarlar
+
+# Plugin ayarları
+plugin:
+  version: "1.0.0"
+  debug: false
+  auto-save-interval: 300 # saniye cinsinden
+
+# Rütbe sistemi ayarları
+rank-system:
+  # Rütbe açılma mesajları
+  rank-unlock:
+    enabled: true
+    title-duration: 10 # saniye
+    subtitle-duration: 70 # saniye
+    fade-in: 20 # saniye
+    fade-out: 20 # saniye
+  
+  # Otomatik rütbe kontrolü
+  auto-check:
+    enabled: true
+    check-interval: 60 # saniye cinsinden
+  
+  # Rütbe ödülleri (gelecekte eklenebilir)
+  rewards:
+    enabled: false
+    give-items: false
+    give-permissions: false
+
+# Mesajlar
+messages:
+  no-permission: "§cBu komutu kullanma izniniz yok!"
+  player-only: "§cBu komut sadece oyuncular tarafından kullanılabilir!"
+  config-reloaded: "§aKonfigürasyon yeniden yüklendi!"
+  rank-unlocked: "§6§l🎉 TEBRİKLER! 🎉"
+  rank-unlocked-subtitle: "§e%rank% §erütbesini kazandınız!"
+  welcome-message: "§6§lHoş geldin %rank% §6§l%player%!"
+  
+  # Rütbe durumları
+  rank-status:
+    current: "§aMevcut Rütbe"
+    unlocked: "§aAçık"
+    unlockable: "§eAçılabilir"
+    locked: "§cKilitli"
+
+# Veritabanı ayarları (gelecekte MySQL desteği için)
+database:
+  type: "yaml" # yaml veya mysql
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "ranksystem"
+    username: "root"
+    password: "password"
+    ssl: false

@@ -1,0 +1,12 @@
+# Oyuncu verileri bu dosyada saklanır
+# Bu dosyayı manuel olarak düzenlemeyin!
+
+players:
+  # Örnek oyuncu verisi:
+  # 12345678-1234-1234-1234-123456789abc:
+  #   name: "OyuncuAdi"
+  #   kills: 0
+  #   money: 0
+  #   playtime: 0
+  #   currentRank: "none"
+  #   lastLogin: 1640995200000
