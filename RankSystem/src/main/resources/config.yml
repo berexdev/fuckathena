@@ -1,0 +1,64 @@
+# RankSystem Configuration
+# Language settings
+language:
+  rank-menu-title: "&6&lRütbe Sistemi"
+  current-rank: "&eMevcut Rütben: &f%rank%"
+  next-rank: "&eSonraki Rütbe: &f%rank%"
+  requirements: "&eGereksinimler:"
+  kills: "&7Öldürme: &f%current%&7/&c%required%"
+  money: "&7Para: &f%current%&7/&c%required%"
+  playtime: "&7Oyun Süresi: &f%current%&7/&c%required% saat"
+  rank-up-available: "&a&lRütbe Atla!"
+  rank-up-not-available: "&c&lGereksinimler Eksik"
+  rank-up-success: "&aTebrikler! &e%rank% &arütbesine yükseldin!"
+  rank-up-fail: "&cRütbe atlamak için tüm gereksinimleri karşılamalısın!"
+  max-rank-reached: "&6En yüksek rütbeye ulaştın!"
+
+# Database settings
+database:
+  type: "sqlite" # Options: sqlite, mysql
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "ranksystem"
+    username: "root"
+    password: ""
+
+# Rank settings
+ranks:
+  default:
+    name: "&7Acemi"
+    prefix: "&7[Acemi]"
+    priority: 0
+  savasci:
+    name: "&aSavaşçı"
+    prefix: "&a[Savaşçı]"
+    priority: 1
+    requirements:
+      kills: 1000
+      money: 3000
+      playtime: 10 # hours
+  sovalye:
+    name: "&bŞövalye"
+    prefix: "&b[Şövalye]"
+    priority: 2
+    requirements:
+      kills: 3000
+      money: 6000
+      playtime: 20
+  terminator:
+    name: "&cTerminatör"
+    prefix: "&c[Terminatör]"
+    priority: 3
+    requirements:
+      kills: 5000
+      money: 10000
+      playtime: 30
+  soul:
+    name: "&5&lSoul"
+    prefix: "&5[&lSOUL&5]"
+    priority: 4
+    requirements:
+      kills: 100000
+      money: 50000
+      playtime: 100

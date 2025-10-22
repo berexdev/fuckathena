@@ -1,0 +1,13 @@
+name: RankSystem
+version: '${project.version}'
+main: com.rankplugin.RankPlugin
+api-version: 1.18
+authors: [RankPlugin]
+description: Modern rank system with GUI menu
+commands:
+  rutbe:
+    description: Opens the rank menu
+    aliases: [rank, rutbeler]
+  rutbeadmin:
+    description: Admin commands for rank system
+    permission: ranksystem.admin
