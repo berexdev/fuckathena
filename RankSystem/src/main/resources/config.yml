@@ -1,0 +1,23 @@
+# Rütbe Sistemi Yapılandırması
+# Rank System Configuration
+
+messages:
+  prefix: "&8[&6★&e Rütbe &6★&8]&r "
+  rank-up: "&a✔ Tebrikler! &e%rank% &arütbesine terfi ettiniz!"
+  rank-already-owned: "&c✘ Bu rütbeye zaten sahipsiniz!"
+  insufficient-requirements: "&c✘ Bu rütbe için gerekli koşulları sağlamıyorsunuz!"
+  menu-title: "&8◆ &6&lRÜTBE SİSTEMİ &8◆"
+  
+  # Requirement messages
+  kills-requirement: "&7Öldürme: &e%current%&7/&6%required%"
+  money-requirement: "&7Para: &e%current%&7/&6%required%"
+  playtime-requirement: "&7Oyun Süresi: &e%current%&7/&6%required% saat"
+  
+  # Status messages
+  status-unlocked: "&a✔ Satın Alınabilir"
+  status-locked: "&c✘ Kilitli"
+  status-owned: "&e★ Sahip Olunan"
+
+# Data storage
+data:
+  save-interval: 300 # seconds (5 minutes)
