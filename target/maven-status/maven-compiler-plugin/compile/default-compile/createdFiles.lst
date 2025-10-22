@@ -1,0 +1,8 @@
+com/bilmem/ranksystem/models/Rank.class
+com/bilmem/ranksystem/managers/RankManager.class
+com/bilmem/ranksystem/models/PlayerData.class
+com/bilmem/ranksystem/commands/RankCommand.class
+com/bilmem/ranksystem/listeners/PlayerListener.class
+com/bilmem/ranksystem/menus/RankMenu.class
+com/bilmem/ranksystem/managers/PlayerDataManager.class
+com/bilmem/ranksystem/RankSystem.class

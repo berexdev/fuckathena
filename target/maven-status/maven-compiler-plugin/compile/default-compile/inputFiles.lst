@@ -1,0 +1,8 @@
+/workspace/src/main/java/com/bilmem/ranksystem/commands/RankCommand.java
+/workspace/src/main/java/com/bilmem/ranksystem/listeners/PlayerListener.java
+/workspace/src/main/java/com/bilmem/ranksystem/RankSystem.java
+/workspace/src/main/java/com/bilmem/ranksystem/managers/RankManager.java
+/workspace/src/main/java/com/bilmem/ranksystem/managers/PlayerDataManager.java
+/workspace/src/main/java/com/bilmem/ranksystem/menus/RankMenu.java
+/workspace/src/main/java/com/bilmem/ranksystem/models/Rank.java
+/workspace/src/main/java/com/bilmem/ranksystem/models/PlayerData.java
