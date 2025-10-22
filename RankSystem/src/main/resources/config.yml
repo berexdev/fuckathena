@@ -1,0 +1,70 @@
+# RankSystem Configuration File
+# Modern Rank System for Minecraft 1.18.2
+
+# Plugin Settings
+settings:
+  # Language (currently only Turkish supported)
+  language: "tr"
+  
+  # Save interval in minutes (how often to save player data)
+  save-interval: 5
+  
+  # Enable debug messages
+  debug: false
+
+# Rank System Settings
+ranks:
+  # Broadcast rank promotions to all players
+  broadcast-promotions: true
+  
+  # Sound settings for rank promotions
+  sounds:
+    enabled: true
+    promotion-sound: "ENTITY_PLAYER_LEVELUP"
+    volume: 1.0
+    pitch: 1.0
+
+# GUI Settings
+gui:
+  # Menu title
+  title: "§0§l◆ §6§lRÜTBE SİSTEMİ §0§l◆"
+  
+  # Menu size (must be multiple of 9, max 54)
+  size: 54
+  
+  # Border material
+  border-material: "BLACK_STAINED_GLASS_PANE"
+  
+  # Decoration material
+  decoration-material: "YELLOW_STAINED_GLASS_PANE"
+
+# Economy Settings
+economy:
+  # Require Vault plugin for economy
+  require-vault: true
+  
+  # Format for displaying money
+  money-format: "%.0f"
+
+# Database Settings (for future MySQL support)
+database:
+  # Currently only file-based storage is supported
+  type: "file"
+  
+  # File settings
+  file:
+    auto-save: true
+    backup-interval: 60 # minutes
+
+# Messages (Turkish)
+messages:
+  prefix: "§6§l[RÜTBE] §f"
+  no-permission: "§cBu komutu kullanmak için yetkiniz yok!"
+  player-only: "§cBu komutu sadece oyuncular kullanabilir!"
+  player-not-found: "§cOyuncu bulunamadı!"
+  invalid-number: "§cGeçerli bir sayı girin!"
+  already-has-rank: "§cZaten bu rütbeye sahipsin veya daha yüksek bir rütben var!"
+  insufficient-funds: "§cYeterli paran yok!"
+  requirements-not-met: "§cGereksinimler karşılanmadı!"
+  promotion-success: "§aTebrikler! %rank% rütbesine terfi ettiniz!"
+  promotion-broadcast: "§f%player% §7oyuncusu §f%rank% §7rütbesine terfi etti!"
